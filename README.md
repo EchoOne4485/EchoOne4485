@@ -1,46 +1,40 @@
-### Hi, I'm Song Qi (`EchoOne4485`) 👋
+<div align="center">
 
-I am a student and researcher at **Nanjing University of Aeronautics and Astronautics (NUAA)**, Nanjing.  
-My work focuses on **Python-based scientific computing & machine learning** (including GNSS-R remote sensing retrieval) as well as **speech interaction pipelines and AI agent engineering**, with an emphasis on reproducible experiments and rigorous offline verification.
+<a href="https://github.com/EchoOne4485">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&height=50&lines=Hi%2C+I%27m+Song+Qi+(EchoOne4485)+%F0%9F%91%8B;AI+Developer+%C2%B7+Agents+%26+Speech+Pipelines;GNSS-R+Remote+Sensing+%C3%97+ML+%40+NUAA" alt="Typing SVG" />
+</a>
 
-```python
-class SongQi:
-    def __init__(self):
-        self.github = "EchoOne4485"
-        self.affiliation = "Nanjing University of Aeronautics and Astronautics (NUAA)"
-        self.location = "Nanjing, China"
-        self.focus = [
-            "GNSS-R Remote Sensing & ML Modeling",
-            "Speech Interaction (ASR / TTS Pipelines)",
-            "AI Agents & Engineering Verification",
-        ]
-        self.stack = ["Python", "Jupyter", "Transformers", "pytest", "HTML/JS"]
+<p>
+  <img src="https://img.shields.io/badge/NUAA-Nanjing%2C%20China-1f6feb?style=flat-square" alt="NUAA" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Transformers" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
+</p>
 
-    def motto(self) -> str:
-        return "Reproducible research, verifiable engineering."
-```
+Building **AI agents**, **ASR/TTS speech pipelines**, and **reproducible ML experiments** at **Nanjing University of Aeronautics and Astronautics**.
+
+</div>
 
 ---
 
-### Featured Project
+### 🤖 What I'm Building
 
-| Project | Domain | Highlights |
+| Project | Stack | What it does |
 | :--- | :--- | :--- |
-| **[ChangeChallenge](https://github.com/EchoOne4485/ChangeChallenge)** | Aviation Voice Interaction · ASR / TTS | Aviation science popularization voice pipeline delivery: fixed `Qwen3-ASR` context hotword pass-through (`prompt`) with 38 normalized aviation terms, migrated local `CosyVoice3` TTS with event-loop & cancellation hardening, and verified via `339/339` offline pytest regression & `29/29` isolation guard tests. |
-
-<details>
-<summary>Core Technical Stack & Engineering Practices</summary>
-
-* **Languages & Tools:** Python, Jupyter Notebook, HTML/CSS/JavaScript, PowerShell, Git
-* **AI & Speech:** Transformers, Qwen3-ASR hotword & terminology normalization, CosyVoice3 local TTS serving
-* **Quality & Verification:** Offline pytest regression suites, mock/isolation guards, SHA-256 manifest & baseline auditing
-
-</details>
+| 🎙️ **[ChangeChallenge](https://github.com/EchoOne4485/ChangeChallenge)** | `Python` · `Qwen3-ASR` · `CosyVoice3` · `pytest` | Aviation science voice interaction pipeline: fixed `Qwen3-ASR` hotword `prompt` pass-through (38 aviation terms), hardened local `CosyVoice3` TTS event-loop/cancellation, and verified with `339/339` offline regression & `29/29` isolation guard tests. |
+| 🔮 **[zhengdabei](https://github.com/EchoOne4485/zhengdabei)** | `Python` · `FastAPI` · `SQLAlchemy` · `HTML/JS` | **棱镜 · AI 短剧用户研究与对话式调查平台**（正大杯参赛项目）：conversational U&A survey engine with SHA-256 frozen question banks, server-side state arbitration, and audit history. |
+| 🌊 **GNSS-R Wind Retrieval** *(Lab Research)* | `Python` · `Jupyter` · `ML` | Sea surface wind speed retrieval experiments and Bagged-Tree model reproduction for CYGNSS remote sensing. |
 
 ---
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+### 🐍 Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EchoOne4485/EchoOne4485/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EchoOne4485/EchoOne4485/output/snake-light.svg" />
+    <img src="https://raw.githubusercontent.com/EchoOne4485/EchoOne4485/output/snake-dark.svg" alt="Contribution Snake" />
+  </picture>
+</div>
