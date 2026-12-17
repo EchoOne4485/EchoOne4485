@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title desc">
+  <title id="title">Song Qi (EchoOne4485) — AI Developer &amp; Researcher at NUAA</title>
+  <desc id="desc">Animated developer hero card for Song Qi at Nanjing University of Aeronautics and Astronautics.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#e2e8f0" stroke-opacity=".045"/>
+    </pattern>
+    <radialGradient id="gridFade" cx="34%" cy="50%" r="72%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="gridMask">
+      <rect width="960" height="300" fill="url(#gridFade)"/>
+    </mask>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="58"/>
+    </filter>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="68%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="cardBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity=".30"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity=".07"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity=".35"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect width="960" height="300" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+    .orb1 { animation: drift1 14s ease-in-out infinite alternate; }
+    .orb2 { animation: drift2 18s ease-in-out infinite alternate; }
+    @keyframes drift1 { to { transform: translate(110px, 32px); } }
+    @keyframes drift2 { to { transform: translate(-120px, -28px); } }
+    .line { opacity: 0; animation: cycle 12s infinite; }
+    .l2 { animation-delay: 4s; }
+    .l3 { animation-delay: 8s; }
+    @keyframes cycle {
+      0%      { opacity: 0; transform: translateY(8px); }
+      5%, 29% { opacity: 1; transform: translateY(0); }
+      34%, 100% { opacity: 0; transform: translateY(-8px); }
+    }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .pulse { animation: pulse 2.2s ease-in-out infinite; }
+    @keyframes pulse { 50% { opacity: .35; } }
+    .float { animation: float 6s ease-in-out infinite alternate; }
+    @keyframes float { to { transform: translateY(-6px); } }
+    @media (prefers-reduced-motion: reduce) {
+      .orb1, .orb2, .cursor, .pulse, .float { animation: none; }
+      .line { animation: none; opacity: 0; }
+      .l1 { opacity: 1; }
+    }
+  </style>
+
+  <!-- Card Background -->
+  <g clip-path="url(#cardClip)">
+    <rect width="960" height="300" fill="#090d16"/>
+    <circle class="orb1" cx="170" cy="68" r="150" fill="#38bdf8" opacity=".13" filter="url(#glow)"/>
+    <circle class="orb2" cx="810" cy="245" r="165" fill="#10b981" opacity=".15" filter="url(#glow)"/>
+    <rect width="960" height="300" fill="url(#grid)" mask="url(#gridMask)"/>
+  </g>
+  <rect x=".5" y=".5" width="959" height="299" rx="18" fill="none" stroke="url(#cardBorder)"/>
+
+  <!-- Location / Affiliation Pill -->
+  <g>
+    <rect x="48" y="38" width="224" height="30" rx="15" fill="#ffffff" fill-opacity=".05" stroke="#ffffff" stroke-opacity=".11"/>
+    <circle class="pulse" cx="66" cy="53" r="4" fill="#34d399"/>
+    <text x="80" y="57.5" class="mono" font-size="12.5" fill="#cbd5e1">NUAA · Nanjing, China</text>
+  </g>
+
+  <!-- Main Heading -->
+  <text x="46" y="142" class="sans" font-size="54" font-weight="700" letter-spacing="-1.6" fill="url(#titleGrad)">Hi, I'm Song Qi.</text>
+
+  <!-- Terminal Prompt Typing Cycle -->
+  <g class="mono" font-size="16.5">
+    <text x="48" y="198" fill="#64748b">~</text>
+    <text x="66" y="198" fill="#34d399">❯</text>
+    <g fill="#f1f5f9">
+      <text class="line l1" x="88" y="198">building AI agents &amp; speech pipelines<tspan class="cursor" fill="#34d399"> ▌</tspan></text>
+      <text class="line l2" x="88" y="198">GNSS-R wind retrieval &amp; ML modeling<tspan class="cursor" fill="#38bdf8"> ▌</tspan></text>
+      <text class="line l3" x="88" y="198">reproducible research · tested Python<tspan class="cursor" fill="#34d399"> ▌</tspan></text>
+    </g>
+  </g>
+
+  <!-- Subtle Subtitle -->
+  <text x="48" y="246" class="mono" font-size="12.5" fill="#64748b">EchoOne4485  ·  Aviation Voice AI  ·  Remote Sensing</text>
+
+  <!-- Floating Workspace Terminal Widget -->
+  <g class="float">
+    <rect x="610" y="48" width="302" height="196" rx="14" fill="#111827" fill-opacity=".76" stroke="#ffffff" stroke-opacity=".11"/>
+    <circle cx="630" cy="68" r="4.5" fill="#ff5f57"/>
+    <circle cx="646" cy="68" r="4.5" fill="#febc2e"/>
+    <circle cx="662" cy="68" r="4.5" fill="#28c840"/>
+    <text x="894" y="72" text-anchor="end" class="mono" font-size="11" fill="#64748b">~/workspace</text>
+    <line x1="610" y1="84" x2="912" y2="84" stroke="#ffffff" stroke-opacity=".08"/>
+
+    <g class="mono" font-size="13">
+      <circle cx="632" cy="111" r="3.8" fill="#34d399"/>
+      <text x="646" y="115.5" fill="#e2e8f0">ChangeChallenge</text>
+      <text x="894" y="115.5" text-anchor="end" font-size="11.5" fill="#64748b">ASR / TTS</text>
+
+      <circle cx="632" cy="141" r="3.8" fill="#38bdf8"/>
+      <text x="646" y="145.5" fill="#e2e8f0">zhengdabei</text>
+      <text x="894" y="145.5" text-anchor="end" font-size="11.5" fill="#64748b">Prism U&amp;A</text>
+
+      <circle cx="632" cy="171" r="3.8" fill="#a78bfa"/>
+      <text x="646" y="175.5" fill="#e2e8f0">gnss-r-lab</text>
+      <text x="894" y="175.5" text-anchor="end" font-size="11.5" fill="#64748b">ML · Lab</text>
+    </g>
+
+    <line x1="628" y1="198" x2="894" y2="198" stroke="#ffffff" stroke-opacity=".07"/>
+    <text x="630" y="222" class="mono" font-size="11.5" fill="#34d399">✓ 339 pytest · 29 guards</text>
+    <text x="894" y="222" text-anchor="end" class="mono" font-size="11" fill="#64748b">PASS</text>
+  </g>
+
+  <!-- Footer Handle -->
+  <text x="912" y="276" text-anchor="end" class="mono" font-size="12" fill="#475569">github.com/EchoOne4485</text>
+</svg>
